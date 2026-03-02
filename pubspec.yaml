@@ -1,0 +1,30 @@
+name: mgs2
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.11.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.5.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+  - assets/IMGs/snakeIMG.png
+  - assets/IMGs/otaconIMG.png
+  - assets/IMGs/raidenIMG.png
+  - assets/IMGs/static.png
+  - assets/IMGs/colonelIMG.png
+  - assets/IMGs/roseIMG.png
+  - assets/IMGs/emmaIMG.png
+  - assets/SFX/alert.mp3
+  - assets/SFX/menu.mp3
